@@ -1,0 +1,11 @@
+services:
+  vuelos-app:
+    build: .
+    container_name: vuelos-app
+    image: vuelos-landing:1.0
+    ports:
+      - "8082:8081"
+    environment:
+      DB_URL: jdbc:mysql://host.docker.internal:3306/vuelos_db?useSSL=false&serverTimezone=Europe/Madrid&allowPublicKeyRetrieval=true
+      DB_USER: vuelos
+      DB_PASSWORD: vuelos1234
